@@ -1,0 +1,8 @@
+{
+	"@metadata": {
+		"authors": [
+			"Luka Simić"
+		]
+	},
+	"filemetadata-desc": "Adds default alt text to images rendered by Parsoid."
+}

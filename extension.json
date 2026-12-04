@@ -1,0 +1,32 @@
+{
+	"name": "FileMetadata",
+	"author": [
+		"[https://kocka.tech/ Luka Simić]"
+	],
+	"url": "https://undertale.wiki/",
+	"descriptionmsg": "filemetadata-desc",
+	"license-name": "MIT",
+	"type": "other",
+	"requires": {
+		"MediaWiki": ">= 1.47.0"
+	},
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\FileMetadata\\": "includes/"
+	},
+	"MessagesDirs": {
+		"FileMetadata": [
+			"i18n"
+		]
+	},
+	"ParsoidModules": [
+		{
+			"name": "FileMetadata",
+			"domProcessors": [
+				{
+					"class": "MediaWiki\\Extension\\FileMetadata\\FileMetadataDOMProcessor"
+				}
+			]
+		}
+	],
+	"manifest_version": 2
+}

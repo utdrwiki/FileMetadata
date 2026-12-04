@@ -32,7 +32,6 @@ jobs:
           repository: wikimedia/mediawiki
           ref: ${{ matrix.mw }}
           path: mediawiki
-          submodules: recursive
       - name: Check out FileMetadata
         uses: actions/checkout@v4
         with:
